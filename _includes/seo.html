@@ -53,7 +53,11 @@
   <meta name="twitter:description" content="{{ seo_description }}">
   <meta name="twitter:url" content="{{ canonical_url }}">
 
-  {% if page.header.image %}
+  {% if page.share_image %}
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{% if page.share_image contains "://" %}{{ page.share_image }}{% else %}{{ page.share_image | prepend: site.url }}{% endif %}">
+    {% if page.share_image_alt %}<meta name="twitter:image:alt" content="{{ page.share_image_alt | escape_once }}">{% endif %}
+  {% elsif page.header.image %}
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
   {% else %}
@@ -66,6 +70,13 @@
   {% if seo_author_twitter %}
     <meta name="twitter:creator" content="@{{ seo_author_twitter }}">
   {% endif %}
+{% elsif page.share_image %}
+  <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+  <meta name="twitter:description" content="{{ seo_description }}">
+  <meta name="twitter:url" content="{{ canonical_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{% if page.share_image contains "://" %}{{ page.share_image }}{% else %}{{ page.share_image | prepend: site.url }}{% endif %}">
+  {% if page.share_image_alt %}<meta name="twitter:image:alt" content="{{ page.share_image_alt | escape_once }}">{% endif %}
 {% endif %}
 
 {% if site.facebook %}
@@ -118,10 +129,8 @@
 {% if page.date %}
   <meta property="og:type" content="article">
 {% endif %}
-{% if page.excerpt %}
+{% if seo_description %}
   <meta property="og:description" name="description" content="{{ seo_description }}">
-{% elsif site.og_description %}
-  <meta property="og:description" name="description" content="{{ site.og_description }}">
 {% endif %}
 {% if seo_url %}
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
@@ -138,7 +147,12 @@
   </script>
 {% endif %}
 
-{% if page.header.image %}
+{% if page.share_image %}
+  <meta property="og:image" content="{% if page.share_image contains "://" %}{{ page.share_image }}{% else %}{{ page.share_image | prepend: site.url }}{% endif %}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  {% if page.share_image_alt %}<meta property="og:image:alt" content="{{ page.share_image_alt | escape_once }}">{% endif %}
+{% elsif page.header.image %}
   <meta property="og:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
 {% elsif page.header.overlay_image %}
   <meta property="og:image" content="{% if page.header.overlay_image contains "://" %}{{ page.header.overlay_image }}{% else %}{{ page.header.overlay_image | prepend: "/images/" | prepend: base_path }}{% endif %}">
