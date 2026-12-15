@@ -42,8 +42,6 @@
     border-radius: 8px;
   }
   .paper + .paper { margin-top: .8em; }
-  .paper-venue { margin: 0; color: var(--paper-accent); font-weight: 650; line-height: 1.35; }
-  .paper-venue span { color: var(--global-text-color); font-weight: 400; }
   h3 { margin: 0; font-size: 1em; line-height: 1.3; letter-spacing: -.015em; text-wrap: pretty; }
   h3 a, h3 a:visited { color: var(--paper-ink); text-decoration: none; }
   h3 a:hover { color: var(--paper-accent); text-decoration: underline; }
@@ -58,12 +56,19 @@
     &:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 4px; }
   }
   .paper-citation {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 1em;
+    margin: 0;
     font-size: .825em;
-    a { flex: none; white-space: nowrap; text-decoration: none; font-weight: 600; }
+    line-height: 1.5;
+    .paper-venue { color: var(--paper-accent); font-weight: 650; }
+    .paper-details { display: inline-block; max-width: 100%; }
+    .paper-reference { white-space: nowrap; }
+    a {
+      margin-inline-start: .45em;
+      padding-inline-start: .7em;
+      border-inline-start: 1px solid var(--paper-line);
+      text-decoration: none;
+      font-weight: 600;
+    }
     a:hover { text-decoration: underline; }
   }
   .credits-link { font-size: .8em; }

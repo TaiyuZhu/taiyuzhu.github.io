@@ -25,10 +25,10 @@ author_profile: true
             <img src="{{ image_url | escape }}" alt="{{ paper.figure_alt | escape }}" width="{{ paper.figure_width }}" height="{{ paper.figure_height }}" {% unless paper == site.data.publications.first %}loading="lazy"{% endunless %}>
           </a>
         {% endif %}
-        <div class="paper-citation">
-          <p class="paper-venue">{{ paper.venue | escape }} <span>{{ paper.details | escape }} ({{ year.name }})</span></p>
-          <a href="{{ paper.url | escape }}" aria-label="Read {{ paper.title | escape }}">Paper <span aria-hidden="true">↗</span></a>
-        </div>
+        <p class="paper-citation">
+          <span class="paper-venue">{{ paper.venue | escape }}</span>
+          <span class="paper-details">{{ paper.details | escape }} <span class="paper-reference">({{ year.name }}) <a href="{{ paper.url | escape }}" aria-label="Read {{ paper.title | escape }}">Paper <span aria-hidden="true">↗</span></a></span></span>
+        </p>
         <p class="byline">{% for name in paper.authors %}{% if name == 'Taiyu Zhu' %}<strong>{{ name }}</strong>{% else %}{{ name | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
       </article>
       {% endfor %}
