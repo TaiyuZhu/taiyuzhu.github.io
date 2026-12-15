@@ -1,0 +1,294 @@
+[
+  {
+    "year": 2026,
+    "venue": "Briefings in Bioinformatics",
+    "details": "27(5), bbag550",
+    "title": "Multimodal deep learning enhances genomic risk prediction for cardiometabolic diseases",
+    "authors": [
+      "Taiyu Zhu",
+      "Upamanyu Ghose",
+      "Héctor Climente-González",
+      "Joanna Howson",
+      "Sile Hu",
+      "Alejo Nevado-Holgado"
+    ],
+    "url": "https://doi.org/10.1093/bib/bbag550",
+    "featured": true
+  },
+  {
+    "year": 2026,
+    "venue": "npj Digital Medicine",
+    "details": "9, 554",
+    "title": "Evaluating large language models for assessment of psychosis risk",
+    "authors": [
+      "Taiyu Zhu",
+      "Alexander Tashevski",
+      "Maxime Taquet",
+      "Matilda Azis",
+      "Tia Jani",
+      "Matthew R. Broome",
+      "Thomas Kabir",
+      "Amedeo Minichino",
+      "Graham K. Murray",
+      "Matthew M. Nour",
+      "Ilina Singh",
+      "Paolo Fusar-Poli",
+      "Alejo Nevado-Holgado",
+      "Philip McGuire",
+      "Dominic Oliver"
+    ],
+    "url": "https://doi.org/10.1038/s41746-026-02928-4",
+    "featured": true
+  },
+  {
+    "year": 2026,
+    "venue": "eBioMedicine",
+    "details": "129, 106343",
+    "title": "Empowering digital health management with on-device large language models for glucose prediction: a model development and validation study",
+    "authors": [
+      "Taiyu Zhu",
+      "Joanna Howson",
+      "Alejo Nevado-Holgado"
+    ],
+    "url": "https://doi.org/10.1016/j.ebiom.2026.106343",
+    "featured": true
+  },
+  {
+    "year": 2025,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "details": "29(8), 5424–5437",
+    "title": "Multi-Horizon Glucose Prediction Across Populations With Deep Domain Generalization",
+    "authors": [
+      "Taiyu Zhu",
+      "Ioannis Afentakis",
+      "Kezhi Li",
+      "Ryan Armiger",
+      "Neil Hill",
+      "Nick Oliver",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/JBHI.2024.3428921",
+    "figure": "multi_horizon_2024.png"
+  },
+  {
+    "year": 2024,
+    "venue": "IEEE Transactions on Biomedical Circuits and Systems",
+    "details": "18(2), 236–246",
+    "title": "Population-Specific Glucose Prediction in Diabetes Care With Transformer-Based Deep Learning on the Edge",
+    "authors": [
+      "Taiyu Zhu",
+      "Lei Kuang",
+      "Chengzhe Piao",
+      "Junming Zeng",
+      "Kezhi Li",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/TBCAS.2023.3348844",
+    "figure": "population_specific_2024.png"
+  },
+  {
+    "year": 2023,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "details": "27(10), 5122–5133",
+    "title": "GluGAN: Generating Personalized Glucose Time Series Using Generative Adversarial Networks",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/JBHI.2023.3271615",
+    "figure": "glugan_2023.png"
+  },
+  {
+    "year": 2023,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "details": "27(10), 5087–5098",
+    "title": "Offline Deep Reinforcement Learning and Off-Policy Evaluation for Personalized Basal Insulin Control in Type 1 Diabetes",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/JBHI.2023.3303367",
+    "figure": "offline_drl_2023.png"
+  },
+  {
+    "year": 2023,
+    "venue": "IEEE International Symposium on Circuits and Systems",
+    "details": "ISCAS, 1–5",
+    "title": "Edge-Based Temporal Fusion Transformer for Multi-Horizon Blood Glucose Prediction",
+    "authors": [
+      "Taiyu Zhu",
+      "Tianrui Chen",
+      "Lei Kuang",
+      "Junming Zeng",
+      "Kezhi Li",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/ISCAS46773.2023.10181448",
+    "figure": "edge_tft_2023.png"
+  },
+  {
+    "year": 2023,
+    "venue": "IEEE Internet of Things Journal",
+    "details": "10(5), 3706–3719",
+    "title": "IoMT-Enabled Real-Time Blood Glucose Prediction With Deep Learning and Edge Computing",
+    "authors": [
+      "Taiyu Zhu",
+      "Lei Kuang",
+      "John Daniels",
+      "Pau Herrero",
+      "Kezhi Li",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/JIOT.2022.3143375",
+    "figure": "iomt_realtime_2023.png"
+  },
+  {
+    "year": 2023,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "details": "70(1), 193–204",
+    "title": "Personalized Blood Glucose Prediction for Type 1 Diabetes Using Evidential Deep Learning and Meta-Learning",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/TBME.2022.3187703",
+    "figure": "evidential_meta_2023.png"
+  },
+  {
+    "year": 2022,
+    "venue": "npj Digital Medicine",
+    "details": "5, 78",
+    "title": "Enhancing self-management in type 1 diabetes with wearables and deep learning",
+    "authors": [
+      "Taiyu Zhu",
+      "Chukwuma Uduku",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Nick Oliver",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1038/s41746-022-00626-5",
+    "figure": "enhancing_self_management_2022.png"
+  },
+  {
+    "year": 2021,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "details": "25(7), 2744–2757",
+    "title": "Deep Learning for Diabetes: A Systematic Review",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/JBHI.2020.3040225",
+    "figure": "deep_learning_diabetes_review_2021.png"
+  },
+  {
+    "year": 2021,
+    "venue": "IEEE International Symposium on Circuits and Systems",
+    "details": "ISCAS, 1–5",
+    "title": "Blood Glucose Prediction in Type 1 Diabetes Using Deep Learning on the Edge",
+    "authors": [
+      "Taiyu Zhu",
+      "Lei Kuang",
+      "Kezhi Li",
+      "Junming Zeng",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/ISCAS51556.2021.9401083"
+  },
+  {
+    "year": 2021,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "details": "25(4), 1223–1232",
+    "title": "Basal Glucose Control in Type 1 Diabetes Using Deep Reinforcement Learning: An In Silico Validation",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1109/JBHI.2020.3014556",
+    "figure": "basal_glucose_drl_2021.png"
+  },
+  {
+    "year": 2021,
+    "venue": "Explainable AI in Healthcare and Medicine",
+    "details": "Springer, Studies in Computational Intelligence 914, 45–53",
+    "title": "Personalized Dual-Hormone Control for Type 1 Diabetes Using Deep Reinforcement Learning",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1007/978-3-030-53352-6_5",
+    "figure": "personalized_dual_hormone_2021.png"
+  },
+  {
+    "year": 2020,
+    "venue": "Sensors",
+    "details": "20(18), 5058",
+    "title": "An Insulin Bolus Advisor for Type 1 Diabetes Using Deep Reinforcement Learning",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Lei Kuang",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.3390/s20185058",
+    "figure": "insulin_bolus_advisor_2020.png"
+  },
+  {
+    "year": 2020,
+    "venue": "KDH Workshop at ECAI",
+    "details": "CEUR Workshop Proceedings 2675, 90–94",
+    "title": "Blood Glucose Prediction for Type 1 Diabetes Using Generative Adversarial Networks",
+    "authors": [
+      "Taiyu Zhu",
+      "Xi Yao",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://ceur-ws.org/Vol-2675/paper15.pdf",
+    "figure": "blood_glucose_gan_2020.png"
+  },
+  {
+    "year": 2020,
+    "venue": "Journal of Healthcare Informatics Research",
+    "details": "4(3), 308–324",
+    "title": "Dilated Recurrent Neural Networks for Glucose Forecasting in Type 1 Diabetes",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Jianwei Chen",
+      "Pau Herrero",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://doi.org/10.1007/s41666-020-00068-2",
+    "figure": "dilated_rnn_jhir_2020.png"
+  },
+  {
+    "year": 2018,
+    "venue": "KDH Workshop at IJCAI–ECAI",
+    "details": "CEUR Workshop Proceedings 2148",
+    "title": "A Deep Learning Algorithm for Personalized Blood Glucose Prediction",
+    "authors": [
+      "Taiyu Zhu",
+      "Kezhi Li",
+      "Pau Herrero",
+      "Jianwei Chen",
+      "Pantelis Georgiou"
+    ],
+    "url": "https://ceur-ws.org/Vol-2148/paper12.pdf",
+    "figure": "dl_algorithm_2018.png"
+  }
+]
