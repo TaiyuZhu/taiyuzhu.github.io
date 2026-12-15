@@ -11,7 +11,7 @@
   max-width: 54rem;
   margin-top: 1em;
   a, a:visited { color: var(--paper-accent); text-underline-offset: .18em; }
-  a:hover, summary:hover { text-decoration: underline; }
+  a:hover { text-decoration: underline; }
   .paper-years {
     display: flex;
     flex-wrap: wrap;
@@ -38,26 +38,34 @@
   }
   .paper { padding: 1.3em 0; }
   .paper + .paper { border-top: 1px solid var(--paper-line); }
-  .paper-venue { margin: 0; color: var(--paper-accent); font-size: .825em; font-weight: 650; }
+  .paper-venue { margin: .75em 0 .28em; color: var(--paper-accent); font-size: .825em; font-weight: 650; }
   .paper-venue span { color: var(--global-text-color); font-weight: 400; }
-  h3 { margin: .35em 0; font-size: 1.1em; line-height: 1.32; letter-spacing: -.019em; text-wrap: pretty; }
+  h3 { margin: 0; font-size: 1.1em; line-height: 1.32; letter-spacing: -.019em; text-wrap: pretty; }
   h3 a, h3 a:visited { color: var(--paper-ink); text-decoration: none; }
   h3 a:hover { color: var(--paper-accent); text-decoration: underline; }
   .byline { margin: 0; font-size: .875em; line-height: 1.6; }
   .byline strong { white-space: nowrap; color: var(--paper-ink); }
-  .paper-actions {
-    margin-top: .75em;
-    font-size: .825em;
-    color: var(--paper-accent);
-    font-weight: 600;
-    a { float: left; text-decoration: none; margin-right: 1.55em; }
-    a:hover { text-decoration: underline; }
-    &::after { content: ""; display: block; clear: both; }
-    summary { cursor: pointer; }
-    details a { float: none; display: block; margin: 1em 0 0; clear: both; }
-    img { display: block; margin: auto; max-height: 26rem; }
+  .paper-figure {
+    display: block;
+    margin: 1.1em auto;
+    cursor: zoom-in;
+    img { display: block; width: 100%; height: auto; background: white; }
+    &:hover img { box-shadow: none; }
+    &:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 4px; }
   }
-
+  .paper-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .5em 1.4em;
+    margin-top: .65em;
+    font-size: .825em;
+    a { text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .figure-credit { font-size: .94em; }
+    .figure-credit a { font-weight: 500; }
+  }
+  .figure-notice { margin: .6em 0 0; font-size: .76em; }
   @media (max-width: 46em) {
     .paper-year { display: block; }
     .paper { padding: 1.15em 0; }
@@ -73,4 +81,56 @@
     gap: .5em 1em;
   }
   .papers .paper-years a { padding-block: .25em; }
+}
+
+html:has(#paper-viewer[open]) { overflow: hidden; }
+#paper-viewer {
+  box-sizing: border-box;
+  padding: 0;
+  margin: auto;
+  width: fit-content;
+  max-width: 96vw;
+  max-height: 94vh;
+  max-height: 94dvh;
+  overflow: auto;
+  border: 0;
+  border-radius: 10px;
+  background: white;
+  color: #142f4a;
+  &::backdrop { background: rgba(7, 22, 44, .76); }
+  .viewer-header {
+    display: flex;
+    gap: .65rem;
+    align-items: center;
+    padding: .65rem .8rem;
+    border-bottom: 1px solid #dbe3ec;
+    p { margin: 0 auto 0 0; font-size: .85rem; line-height: 1.35; font-weight: 650; max-width: 48rem; }
+  }
+  button {
+    flex: none;
+    background: #edf4fc;
+    color: #164f85;
+    border: 0;
+    border-radius: 5px;
+    padding: 0 .7rem;
+    height: 2.25rem;
+    font: inherit;
+    font-size: .85rem;
+    font-weight: 600;
+    cursor: pointer;
+    &:hover { background: #deeafa; }
+  }
+  .viewer-close { width: 2.25rem; padding: 0; font-size: 1.4rem; line-height: 1; }
+  .viewer-scroll { max-height: 73vh; max-height: 73dvh; overflow: auto; overscroll-behavior: contain; padding: .65rem; }
+  img { display: block; width: auto; height: auto; max-width: 100%; max-height: 67vh; max-height: 67dvh; margin: auto; cursor: zoom-in; }
+  .viewer-scroll.is-zoomed img { max-width: none; max-height: none; cursor: zoom-out; }
+  .viewer-credit:not(:empty) { padding: .6rem 1rem; font-size: .78rem; border-top: 1px solid #dbe3ec; }
+  .viewer-credit a { color: #165796; }
+  @media (max-width: 42em) {
+    .viewer-header { flex-wrap: wrap; }
+    .viewer-header p { flex-basis: 100%; font-size: .82rem; }
+    .viewer-close { margin-left: auto; }
+    .viewer-scroll { max-height: 56vh; max-height: 56dvh; }
+    img { max-height: 50vh; max-height: 50dvh; }
+  }
 }

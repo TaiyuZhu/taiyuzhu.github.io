@@ -13,7 +13,13 @@
       "Alejo Nevado-Holgado"
     ],
     "url": "https://doi.org/10.1093/bib/bbag550",
-    "featured": true
+    "featured": true,
+    "figure": "deepgp_2026.webp",
+    "figure_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647273/#f1",
+    "figure_licence": "CC BY 4.0",
+    "figure_width": 1599,
+    "figure_height": 742,
+    "figure_alt": "DeepGP combines genetic variants from 22 chromosomes with demographic data to estimate cardiometabolic disease risk. The diagram also shows how the UK Biobank data were split for training and testing."
   },
   {
     "year": 2026,
@@ -38,7 +44,13 @@
       "Dominic Oliver"
     ],
     "url": "https://doi.org/10.1038/s41746-026-02928-4",
-    "featured": true
+    "featured": true,
+    "figure": "psychosis_risk_2026.png",
+    "figure_source": "https://www.nature.com/articles/s41746-026-02928-4/figures/1",
+    "figure_licence": "CC BY 4.0",
+    "figure_width": 2002,
+    "figure_height": 648,
+    "figure_alt": "The model analyses interview transcripts across 15 symptom domains. It produces structured scores that researchers check against their own ratings."
   },
   {
     "year": 2026,
@@ -51,7 +63,13 @@
       "Alejo Nevado-Holgado"
     ],
     "url": "https://doi.org/10.1016/j.ebiom.2026.106343",
-    "featured": true
+    "featured": true,
+    "figure": "glullm_2026.png",
+    "figure_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13320499/figure/fig1/",
+    "figure_licence": "CC BY 4.0",
+    "figure_width": 1712,
+    "figure_height": 784,
+    "figure_alt": "GluLLM combines clinical notes, daily events and glucose readings on a smartphone to predict glucose levels. A second panel shows adapters for other chronic conditions."
   },
   {
     "year": 2025,
@@ -68,7 +86,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/JBHI.2024.3428921",
-    "figure": "multi_horizon_2024.png"
+    "figure": "multi_horizon_2024.png",
+    "figure_width": 1049,
+    "figure_height": 449,
+    "figure_alt": "A transformer forecasts glucose at several time points. A separate panel shows how the model is trained and tested across different populations."
   },
   {
     "year": 2024,
@@ -84,7 +105,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/TBCAS.2023.3348844",
-    "figure": "population_specific_2024.png"
+    "figure": "population_specific_2024.png",
+    "figure_width": 901,
+    "figure_height": 532,
+    "figure_alt": "A temporal fusion transformer uses sensor readings and demographic information to forecast glucose on a wearable wristband."
   },
   {
     "year": 2023,
@@ -98,7 +122,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/JBHI.2023.3271615",
-    "figure": "glugan_2023.png"
+    "figure": "glugan_2023.png",
+    "figure_width": 688,
+    "figure_height": 330,
+    "figure_alt": "Six scatter plots compare real and synthetic glucose time series using principal component analysis and t-SNE."
   },
   {
     "year": 2023,
@@ -111,7 +138,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/JBHI.2023.3303367",
-    "figure": "offline_drl_2023.png"
+    "figure": "offline_drl_2023.png",
+    "figure_width": 864,
+    "figure_height": 419,
+    "figure_alt": "A basal insulin policy is trained and evaluated on existing data before testing in a simulation."
   },
   {
     "year": 2023,
@@ -127,7 +157,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/ISCAS46773.2023.10181448",
-    "figure": "edge_tft_2023.png"
+    "figure": "edge_tft_2023.png",
+    "figure_width": 626,
+    "figure_height": 409,
+    "figure_alt": "A wearable device runs a temporal fusion transformer that uses observed and known inputs to predict future glucose levels."
   },
   {
     "year": 2023,
@@ -143,7 +176,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/JIOT.2022.3143375",
-    "figure": "iomt_realtime_2023.png"
+    "figure": "iomt_realtime_2023.png",
+    "figure_width": 828,
+    "figure_height": 420,
+    "figure_alt": "A continuous glucose monitor sends data to a wearable processor connected to a smartphone, cloud services and clinicians."
   },
   {
     "year": 2023,
@@ -157,7 +193,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/TBME.2022.3187703",
-    "figure": "evidential_meta_2023.png"
+    "figure": "evidential_meta_2023.png",
+    "figure_width": 543,
+    "figure_height": 529,
+    "figure_alt": "The diagram compares model adaptation for a new participant with and without meta-learning from previous participants."
   },
   {
     "year": 2022,
@@ -173,7 +212,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1038/s41746-022-00626-5",
-    "figure": "enhancing_self_management_2022.png"
+    "figure": "enhancing_self_management_2022.png",
+    "figure_width": 2005,
+    "figure_height": 824,
+    "figure_alt": "A diagram of the wearable sensor and smartphone system alongside the stages of the clinical study."
   },
   {
     "year": 2021,
@@ -187,7 +229,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/JBHI.2020.3040225",
-    "figure": "deep_learning_diabetes_review_2021.png"
+    "figure": "deep_learning_diabetes_review_2021.png",
+    "figure_width": 630,
+    "figure_height": 497,
+    "figure_alt": "The flow diagram traces study selection from database search to the papers on diagnosis, glucose management and complications."
   },
   {
     "year": 2021,
@@ -202,7 +247,13 @@
       "Pau Herrero",
       "Pantelis Georgiou"
     ],
-    "url": "https://doi.org/10.1109/ISCAS51556.2021.9401083"
+    "url": "https://doi.org/10.1109/ISCAS51556.2021.9401083",
+    "figure": "edge_prediction_2021.png",
+    "figure_source": "https://discovery.ucl.ac.uk/id/eprint/10140471/",
+    "figure_licence": "IEEE",
+    "figure_width": 960,
+    "figure_height": 1200,
+    "figure_alt": "A server trains a neural network on glucose sensor data. A microcontroller runs the trained model on a wearable device."
   },
   {
     "year": 2021,
@@ -216,7 +267,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1109/JBHI.2020.3014556",
-    "figure": "basal_glucose_drl_2021.png"
+    "figure": "basal_glucose_drl_2021.png",
+    "figure_width": 1602,
+    "figure_height": 682,
+    "figure_alt": "The reinforcement learning system uses data from simulated participants and glucose monitors to learn basal insulin control."
   },
   {
     "year": 2021,
@@ -229,7 +283,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1007/978-3-030-53352-6_5",
-    "figure": "personalized_dual_hormone_2021.png"
+    "figure": "personalized_dual_hormone_2021.png",
+    "figure_width": 735,
+    "figure_height": 512,
+    "figure_alt": "Panels compare daily glucose profiles under different control strategies, with individual traces and glucose thresholds."
   },
   {
     "year": 2020,
@@ -244,7 +301,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.3390/s20185058",
-    "figure": "insulin_bolus_advisor_2020.png"
+    "figure": "insulin_bolus_advisor_2020.png",
+    "figure_width": 2952,
+    "figure_height": 1349,
+    "figure_alt": "Actor and critic networks use stored experience from a diabetes simulation to learn an insulin bolus policy."
   },
   {
     "year": 2020,
@@ -259,7 +319,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://ceur-ws.org/Vol-2675/paper15.pdf",
-    "figure": "blood_glucose_gan_2020.png"
+    "figure": "blood_glucose_gan_2020.png",
+    "figure_width": 1640,
+    "figure_height": 724,
+    "figure_alt": "A generator and discriminator learn from glucose and insulin records to predict blood glucose."
   },
   {
     "year": 2020,
@@ -274,7 +337,10 @@
       "Pantelis Georgiou"
     ],
     "url": "https://doi.org/10.1007/s41666-020-00068-2",
-    "figure": "dilated_rnn_jhir_2020.png"
+    "figure": "dilated_rnn_jhir_2020.png",
+    "figure_width": 1406,
+    "figure_height": 775,
+    "figure_alt": "Processed health records pass through dilated recurrent layers and a fully connected layer to produce a glucose forecast."
   },
   {
     "year": 2018,
@@ -289,6 +355,9 @@
       "Pantelis Georgiou"
     ],
     "url": "https://ceur-ws.org/Vol-2148/paper12.pdf",
-    "figure": "dl_algorithm_2018.png"
+    "figure": "dl_algorithm_2018.png",
+    "figure_width": 1011,
+    "figure_height": 405,
+    "figure_alt": "Connections span progressively more time steps as the dilation increases from one in the first hidden layer to sixteen in the output layer."
   }
 ]
