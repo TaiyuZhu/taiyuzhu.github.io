@@ -8,9 +8,6 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Team"
-    url: https://max-llm.github.io/
-
   - title: "Research"
     url: /research/
 
@@ -21,8 +18,11 @@ main:
   #   url: /talks/    
 
   - title: "Teaching"
-    url: /teaching/    
-    
+    url: /teaching/
+
+  - title: "Team"
+    url: https://max-llm.github.io/
+
   # - title: "Portfolio"
   #   url: /portfolio/
         
