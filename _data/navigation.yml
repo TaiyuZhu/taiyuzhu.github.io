@@ -9,7 +9,7 @@
 
 main:
   - title: "Team"
-    url: /team/
+    url: https://max-llm.github.io/
 
   - title: "Research"
     url: /research/
