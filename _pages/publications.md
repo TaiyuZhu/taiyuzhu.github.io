@@ -7,7 +7,7 @@ author_profile: true
 {% include base_path %}
 {% assign years = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
 <div class="papers">
-  <p>Selected publications where I am first or last author. See <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> for my full publication record.</p>
+  <p>See <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> for my full publication list.</p>
   <nav class="paper-years" aria-label="Publications by year">
     {% for year in years %}<a href="#papers-{{ year.name }}">{{ year.name }}</a>{% endfor %}
   </nav>
