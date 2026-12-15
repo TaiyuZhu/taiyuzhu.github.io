@@ -4,7 +4,6 @@
   if (!viewer || !viewer.showModal) return;
   const pane = viewer.querySelector('.viewer-scroll');
   const zoom = viewer.querySelector('.viewer-zoom');
-  const credit = viewer.querySelector('.viewer-credit');
 
   function setZoom(enlarged) {
     const image = pane.querySelector('img');
@@ -27,8 +26,6 @@
       const image = link.querySelector('img').cloneNode();
       image.removeAttribute('loading');
       pane.replaceChildren(image);
-      const source = paper.querySelector('.figure-credit');
-      credit.replaceChildren(...(source ? [source.cloneNode(true)] : []));
       setZoom(false);
       viewer.showModal();
     });
